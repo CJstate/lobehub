@@ -1,6 +1,7 @@
 export * from './abstractChunk';
 export * from './agentSignal/analyzeIntent';
 export * from './agentSignal/selfEvolution';
+export * from './agentSpeakingLines';
 export * from './answerWithContext';
 export * from './botReplyOpener';
 export * from './botRetro';

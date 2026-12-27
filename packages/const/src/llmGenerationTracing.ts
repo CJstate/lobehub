@@ -8,6 +8,7 @@
  */
 export const TRACING_SCENARIOS = {
   AgentSignal: 'agent_signal',
+  AgentSpeakingLines: 'agent_speaking_lines',
   ApiObjectsGenerate: 'api_objects_generate',
   ApiTextGenerate: 'api_text_generate',
   AgentWelcome: 'agent_welcome',
